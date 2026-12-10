@@ -1,0 +1,32 @@
+[project]
+name = "azure-agent-memory-lab"
+version = "0.1.0"
+description = "Reproducible experiments for long-term memory in LLM agents"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "pydantic>=2.12,<3", "faiss-cpu==1.13.2", "numpy>=2,<3",
+    "openai==3.62.2", "azure-identity==1.27.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10"]
+
+[project.optional-dependencies]
+cosmos = ["azure-cosmos-agent-memory==0.4.1b1"]
+playground = ["streamlit==1.68.0"]
+
+[project.scripts]
+memory-lab = "memory_lab.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "memory_lab"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

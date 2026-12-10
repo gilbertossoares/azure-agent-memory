@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+mlruns/
+mlartifacts/
+.streamlit/secrets.toml
+.DS_Store
+/results/
+.cache/
+*.log

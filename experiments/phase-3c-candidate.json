@@ -1,0 +1,74 @@
+{
+  "configuration": {
+    "adapter_versions": {
+      "full_history": "1",
+      "no_memory": "1",
+      "vector_memory": "1"
+    },
+    "application_policies": [],
+    "cache_policy": "disabled",
+    "chat_deployment": {
+      "auth_mode": "api-key",
+      "deployment": "gpt-6.2-sol",
+      "endpoint_sha256": null,
+      "model_version": "gpt-6.2-sol-2026-11-17"
+    },
+    "context_budget_turns": 200,
+    "context_order": "chronological",
+    "dataset_split": "development",
+    "development_dataset_sha256": "7aa65d95ebbf4dc17c3caee5948041d95fb00245698aebfeddda10ea648be570",
+    "embedding_batch_size": 32,
+    "embedding_deployment": {
+      "auth_mode": "api-key",
+      "deployment": "text-embedding-3-small",
+      "endpoint_sha256": null,
+      "model_version": null
+    },
+    "embedding_dimensions": 1536,
+    "embedding_provider": "azure-openai",
+    "execution_limits": {
+      "concurrency": 1,
+      "max_embedding_tokens": 100000,
+      "max_estimated_cost": null,
+      "max_generation_tokens": 12288,
+      "max_requests": 400,
+      "max_retries": 1,
+      "max_trials": 18,
+      "timeout_seconds": 30.0
+    },
+    "fixture_checksums": {
+      "synthetic-v1.json": "75a48f226909e7c02290fae403ad476fb0de401889f4bc5c85477339a068b31a",
+      "synthetic-v2-dev.json": "7aa65d95ebbf4dc17c3caee5948041d95fb00245698aebfeddda10ea648be570",
+      "synthetic-v2-eval.json": "f59d36b479c4726f211c7c8666f7da08afcc35c1e814fdfa07bced4c99221a07"
+    },
+    "generation": {
+      "max_output_tokens": 512,
+      "profile": "minimal",
+      "reasoning_effort": null,
+      "request_seed": null,
+      "store": null,
+      "temperature": null,
+      "top_p": null
+    },
+    "generation_provider": "azure-openai",
+    "lockfile_sha256": "87057c1cea5860bbf834d44903d1c7a25303be8d30169423639725e41574cde6",
+    "metric_schema_version": 3,
+    "normalization": "l2",
+    "policy_mode": "native",
+    "pricing": null,
+    "sdk_versions": {
+      "azure_identity": "1.27.1",
+      "openai": "3.62.2"
+    },
+    "seed": 42,
+    "system_instructions_sha256": "8883e3d89549f7ddabb25d044421662a92d851cf86b2f5e0793a97a15e9421d5",
+    "top_k_values": [
+      5
+    ],
+    "vector_index_type": "IndexFlatIP"
+  },
+  "development_run_id": null,
+  "schema_version": 1,
+  "sha256": "03c44b1f831495d5ae9a382877df2a3d775e7bd126cdcb203f8eda3623f205b7",
+  "state": "candidate"
+}

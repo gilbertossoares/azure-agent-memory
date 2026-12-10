@@ -1,0 +1,2 @@
+seed = 42
+history_sizes = [10, 50, 200]

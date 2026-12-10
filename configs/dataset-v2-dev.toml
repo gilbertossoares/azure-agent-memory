@@ -1,0 +1,4 @@
+schema_version = 2
+split = "development"
+seed = 317
+history_sizes = [10, 50, 200]

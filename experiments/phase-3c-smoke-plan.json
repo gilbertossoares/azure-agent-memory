@@ -1,0 +1,57 @@
+{
+  "dataset_split": "development",
+  "dataset_sha256": "7aa65d95ebbf4dc17c3caee5948041d95fb00245698aebfeddda10ea648be570",
+  "case_ids": [
+    "d2-case-01-1",
+    "d2-case-01-2",
+    "d2-case-01-3",
+    "d2-case-01-4",
+    "d2-case-01-5",
+    "d2-case-01-6"
+  ],
+  "case_count": 6,
+  "history_sizes": [
+    10
+  ],
+  "history_variant_count": 1,
+  "adapters": [
+    "no_memory",
+    "full_history",
+    "vector_memory"
+  ],
+  "adapter_count": 3,
+  "repetitions": 1,
+  "top_k_values": [
+    5
+  ],
+  "primary_trials": 18,
+  "before_forgetting_probes": 3,
+  "preservation_probes": 3,
+  "generation_requests_before_retries": 24,
+  "embedding_requests_cold_before_retries": 84,
+  "total_provider_requests_cold_before_retries": 108,
+  "input_volume_utf8_plus_chat_framing_estimate": {
+    "generation": 22606,
+    "embedding": 7643
+  },
+  "generation_output_token_allowance_before_retries": 1536,
+  "estimated_cold_cost_before_retries": null,
+  "currency": null,
+  "execution_limits": {
+    "max_trials": 18,
+    "max_requests": 400,
+    "max_generation_tokens": 4000,
+    "max_embedding_tokens": 100000,
+    "max_estimated_cost": null,
+    "timeout_seconds": 30.0,
+    "max_retries": 1,
+    "concurrency": 1
+  },
+  "note": "Counts assume full completion and one vector per turn/query, with a cold cache and no retries. Input volume and optional prices are estimates, not billing guarantees.",
+  "configuration_state": "candidate",
+  "live_executed": false,
+  "configuration_diagnostics": {
+    "generation": "set AZURE_OPENAI_CHAT_DEPLOYMENT and AZURE_OPENAI_CHAT_ENDPOINT or AZURE_OPENAI_ENDPOINT",
+    "embedding": "set AZURE_OPENAI_EMBEDDING_DEPLOYMENT and AZURE_OPENAI_EMBEDDING_ENDPOINT or AZURE_OPENAI_ENDPOINT"
+  }
+}
